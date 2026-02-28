@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-26T09:38:56 IST" name="Default suite" finished-at="2026-02-26T09:38:57 IST" duration-ms="77">
+    <groups>
+    </groups>
+    <test started-at="2026-02-26T09:38:56 IST" name="Default test" finished-at="2026-02-26T09:38:57 IST" duration-ms="77">
+      <class name="testngexp.After_and_Before">
+        <test-method is-config="true" signature="sum()[pri:0, instance:testngexp.After_and_Before@77c2494c]" started-at="2026-02-26T09:38:57 IST" name="sum" finished-at="2026-02-26T09:38:57 IST" duration-ms="10" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- sum -->
+        <test-method signature="sub()[pri:0, instance:testngexp.After_and_Before@77c2494c]" started-at="2026-02-26T09:38:57 IST" name="sub" finished-at="2026-02-26T09:38:57 IST" duration-ms="8" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- sub -->
+        <test-method is-config="true" signature="multi()[pri:0, instance:testngexp.After_and_Before@77c2494c]" started-at="2026-02-26T09:38:57 IST" name="multi" finished-at="2026-02-26T09:38:57 IST" duration-ms="1" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- multi -->
+      </class> <!-- testngexp.After_and_Before -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<suite name="Suite">
+  <test thread-count="5" name="Test">
+  <groups><run><include name="group1"></include></run></groups>
+    <classes>  
+      <class name="testngexp.Grouping_exp"/>
+      <class name="testngexp.grouping_exp2"/>
+    </classes>
+  </test> <!-- Test -->
+</suite> <!-- Suite -->
